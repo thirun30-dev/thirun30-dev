@@ -33,11 +33,9 @@
 | Project | Description | Stack |
 |---|---|---|
 | 🐝 **BUMBLEB AMR** | Autonomous warehouse mobile robot with navigation and a web-based monitoring dashboard | ROS 2, Nav2, Web dashboard |
-| 📦 **Optimus – AMR** *(journal paper)* | Low-cost ROS 2 AMR using rotation-first navigation and web-based mission control for warehouse transport | ROS 2, Nav2, Python |
 | 🛞 **[Nova-Bot](https://github.com/thirun30-dev/nova_ws)** | Differential-drive mobile robot: full simulation workspace plus a 3D-printed hardware build | ROS 2, Gazebo, Raspberry Pi 5, Arduino Nano, RPLidar A1M8, MPU9250 |
 | 🧠 **E.D.G.E.** | *Enhanced Digital General Intelligence Engine*: an LLM-powered fleet brain that plans and coordinates an AMR, a robot arm and a humanoid in a simulated warehouse | ROS 2 Jazzy, Nav2, MoveIt (Panda), Ollama (Qwen 2.5), Python |
 | 🦾 **18-DOF Humanoid** *(in development)* | Bipedal humanoid robot with 18 degrees of freedom | CAD, Servo control, Embedded C++ |
-| 🛡️ **OPTIMUS AI** | Personal AI assistant for system maintenance, video analysis and robotics learning, running as a Telegram bot | Python, LLMs, Telegram API |
 
 ---
 
